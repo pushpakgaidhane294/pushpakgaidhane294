@@ -1,6 +1,6 @@
 # Hi 👋, I'm Pushpak Gaidhane
 
-### Aspiring Software Developer | Java | Spring Boot | Python | AI/ML
+### Aspiring Software Developer | Java| Python | AI/ML
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Building+Real+World+Applications;Exploring+AI+and+Machine+Learning;Always+Learning+Something+New)
 
