@@ -1,239 +1,186 @@
-\<!-- PROFILE HEADER -->
+# Hi 👋, I'm Pushpak Gaidhane
 
-\<h1 align="center">Hi 👋, I'm Pushpak Gaidhane\</h1>
+### Aspiring Software Developer | Java | Spring Boot | Python | AI/ML
 
-\<h3 align="center">Aspiring Software Developer | Java | Spring Boot | Python | AI/ML\</h3>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Building+Real+World+Applications;Exploring+AI+and+Machine+Learning;Always+Learning+Something+New)
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Building+Real+World+Applications;Exploring+AI+and+Machine+Learning;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Developer+in+Progress;Building+Real+World+Applications;Exploring+AI+and+Machine+Learning;Always+Learning+Something+New)" alt="Typing SVG" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/pushpakgaidhane294](https://github.com/pushpakgaidhane294)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/pushpak-gaidhane](https://www.linkedin.com/in/pushpak-gaidhane)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:pushpakgaidhane\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<!-- ABOUT ME -->
-
-\<h2>👨‍💻 About Me\</h2>
-
-\<p>
-I'm \<b>Pushpak Gaidhane\</b>, a B.Tech student specializing in Artificial Intelligence and Data Science at \<b>Yeshwantrao Chavan College of Engineering (YCCE), Nagpur\</b>.
-\</p>
-
-\<p>
-I am passionate about software development, Java programming, backend development, databases and Artificial Intelligence. I enjoy building practical applications and solving real-world problems through technology.
-\</p>
-
-\<ul>
-&#x20; \<li>🎓 B.Tech – Artificial Intelligence and Data Science\</li>
-&#x20; \<li>💻 Aspiring Software Developer\</li>
-&#x20; \<li>☕ Learning Java and Spring Boot development\</li>
-&#x20; \<li>🤖 Exploring Artificial Intelligence and Machine Learning\</li>
-&#x20; \<li>🚀 Interested in building scalable applications\</li>
-&#x20; \<li>📍 Nagpur, Maharashtra, India\</li>
-&#x20; \<li>📧 pushpakgaidhane\@gmail.com\</li>
-\</ul>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pushpakgaidhane294)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushpak-gaidhane)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pushpakgaidhane@gmail.com)
 
 ---
 
-\<!-- TECH STACK -->
+## 👨‍💻 About Me
 
-\<h2>🛠️ Technical Skills\</h2>
+I'm **Pushpak Gaidhane**, a B.Tech student specializing in **Artificial Intelligence and Data Science** at **Yeshwantrao Chavan College of Engineering (YCCE), Nagpur**.
 
-\<h3>Programming Languages\</h3>
+I am passionate about software development, Java programming, backend development, databases, and Artificial Intelligence. I enjoy building practical applications and solving real-world problems through technology.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,mysql](https://skillicons.dev/icons?i=java,python,c,cpp,mysql)" />
-\</p>
-
-\<h3>Frontend Development\</h3>
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
-\</p>
-
-\<h3>Backend Development\</h3>
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,fastapi](https://skillicons.dev/icons?i=spring,fastapi)" />
-\</p>
-
-\<h3>Databases & Cloud\</h3>
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,firebase,aws](https://skillicons.dev/icons?i=postgres,firebase,aws)" />
-\</p>
-
-\<h3>AI, Data Science & Tools\</h3>
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,sklearn,git,github,vscode,idea](https://skillicons.dev/icons?i=python,sklearn,git,github,vscode,idea)" />
-\</p>
+- 🎓 B.Tech – Artificial Intelligence and Data Science
+- 💻 Aspiring Software Developer
+- ☕ Learning Java and Spring Boot development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🚀 Interested in building real-world applications
+- 📍 Nagpur, Maharashtra, India
+- 📧 pushpakgaidhane@gmail.com
 
 ---
 
-\<!-- PROJECTS -->
+## 🛠️ Technical Skills
 
-\<h2>🚀 Featured Projects\</h2>
+**Programming Languages**
 
-\<h3>1. FinTrack – Personal Finance Management System\</h3>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-\<p>
-A personal finance management application that helps users track income, expenses and transactions through an interactive dashboard.
-\</p>
+**Frontend Development**
 
-\<p>\<b>Tech Stack:\</b> Java | Spring Boot | PostgreSQL | Thymeleaf | HTML | CSS\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-\<ul>
-&#x20; \<li>Income and expense tracking\</li>
-&#x20; \<li>Transaction management\</li>
-&#x20; \<li>Financial summaries and analytics\</li>
-&#x20; \<li>PostgreSQL database integration\</li>
-\</ul>
+**Backend Development**
 
-\<p>
-&#x20; \<a href="[https://github.com/pushpakgaidhane294/FinTrack](https://github.com/pushpakgaidhane294/FinTrack)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://fintrack-app-x76h.onrender.com](https://fintrack-app-x76h.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-\<h3>2. AI Content Generation Chatbot\</h3>
+**Databases and Cloud**
 
-\<p>
-An AI-powered content generation application for generating emails, reports and other written content using customizable prompts and generative AI.
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-\<p>\<b>Tech Stack:\</b> Python | FastAPI | Groq API | GPT-OSS-120B | SQLite\</p>
+**AI, Data Science and Tools**
 
-\<ul>
-&#x20; \<li>AI-powered content generation\</li>
-&#x20; \<li>Customizable prompts and writing styles\</li>
-&#x20; \<li>Conversation history management\</li>
-&#x20; \<li>Content generation workflows\</li>
-\</ul>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-\<p>
-&#x20; \<a href="[https://github.com/pushpakgaidhane294/AI_Content_Generation_Chatbot](https://github.com/pushpakgaidhane294/AI_Content_Generation_Chatbot)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://ai-content-generation-chatbot-1.onrender.com](https://ai-content-generation-chatbot-1.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+---
 
-\<h3>3. Civic Connect – Smart City Complaint Management\</h3>
+## 🚀 Featured Projects
 
-\<p>
+### 1. FinTrack – Personal Finance Management System
+
+A personal finance management application that helps users track income, expenses, and transactions through an interactive dashboard.
+
+**Tech Stack:** Java | Spring Boot | PostgreSQL | Thymeleaf | HTML | CSS
+
+- Income and expense tracking
+- Transaction management
+- Financial summaries and analytics
+- PostgreSQL database integration
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/pushpakgaidhane294/FinTrack)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fintrack-app-x76h.onrender.com)
+
+### 2. AI Content Generation Chatbot
+
+An AI-powered content generation application for generating emails, reports, and other written content using customizable prompts and generative AI.
+
+**Tech Stack:** Python | FastAPI | Groq API | GPT-OSS-120B | SQLite | SQLAlchemy
+
+- AI-powered content generation
+- Customizable prompts and writing styles
+- Conversation history management
+- Content generation workflows
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/pushpakgaidhane294/AI_Content_Generation_Chatbot)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ai-content-generation-chatbot-1.onrender.com)
+
+### 3. Civic Connect – Smart City Complaint Management
+
 A smart-city civic complaint management platform that enables citizens to report civic issues and allows administrators to monitor and manage complaints.
-\</p>
 
-\<p>\<b>Tech Stack:\</b> React | Firebase | Firestore | FastAPI | Python | Machine Learning\</p>
+**Tech Stack:** React | Firebase | Firestore | FastAPI | Python | Machine Learning
 
-\<ul>
-&#x20; \<li>Civic complaint reporting and tracking\</li>
-&#x20; \<li>Administrative dashboard\</li>
-&#x20; \<li>Complaint status monitoring\</li>
-&#x20; \<li>AI-based complaint image verification\</li>
-\</ul>
+- Civic complaint reporting and tracking
+- Administrative dashboard
+- Complaint status monitoring
+- AI-based complaint image verification
 
-\<p>
-&#x20; \<a href="[https://github.com/pushpakgaidhane294/sudhaar-admin-dashboard](https://github.com/pushpakgaidhane294/sudhaar-admin-dashboard)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://sudhaar-admin-dashboard.vercel.app/](https://sudhaar-admin-dashboard.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/pushpakgaidhane294/sudhaar-admin-dashboard)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sudhaar-admin-dashboard.vercel.app/)
 
-\<h3>4. AI Weather Forecasting Dashboard\</h3>
+### 4. AI Weather Forecasting Dashboard
 
-\<p>
-An interactive weather dashboard providing weather information, visualizations and machine-learning-based anomaly detection.
-\</p>
+An interactive weather dashboard providing weather information, visualizations, and machine-learning-based anomaly detection.
 
-\<p>\<b>Tech Stack:\</b> Python | Streamlit | Pandas | Scikit-learn | Plotly\</p>
+**Tech Stack:** Python | Streamlit | Pandas | Scikit-learn | Plotly
 
-\<ul>
-&#x20; \<li>Weather information and visualizations\</li>
-&#x20; \<li>Interactive dashboard\</li>
-&#x20; \<li>Machine learning-based anomaly detection\</li>
-&#x20; \<li>Weather insights\</li>
-\</ul>
+- Weather information and visualizations
+- Interactive dashboard
+- Machine learning-based anomaly detection
+- Weather insights
 
-\<p>
-&#x20; \<a href="[https://github.com/pushpakgaidhane294/weather_forecast_dashboard-ML-](https://github.com/pushpakgaidhane294/weather_forecast_dashboard-ML-)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://2mhbxbzmjzpdandf4e2anw.streamlit.app/](https://2mhbxbzmjzpdandf4e2anw.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/pushpakgaidhane294/weather_forecast_dashboard-ML-)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00A86B?style=for-the-badge&logo=streamlit&logoColor=white)](https://2mhbxbzmjzpdandf4e2anw.streamlit.app/)
 
 ---
 
-\<!-- EXPERIENCE -->
+## 💼 Experience
 
-\<h2>💼 Experience\</h2>
+### Data Science Intern – Alexler Infotech
 
-\<h3>Data Science Intern – Alexler Infotech\</h3>
+**June 2025 – July 2025**
 
-\<p>\<b>June 2025 – July 2025\</b>\</p>
-
-\<ul>
-&#x20; \<li>Analyzed AI job market datasets to identify salary trends and hiring patterns.\</li>
-&#x20; \<li>Cleaned and transformed datasets using Excel.\</li>
-&#x20; \<li>Used Pivot Tables and Charts for data analysis.\</li>
-&#x20; \<li>Generated analytical insights for data-driven decision-making.\</li>
-\</ul>
+- Analyzed AI job market datasets to identify salary trends and hiring patterns.
+- Cleaned and transformed datasets using Excel.
+- Used Pivot Tables and Charts for data analysis.
+- Generated analytical insights for data-driven decision-making.
 
 ---
 
-\<!-- EDUCATION -->
+## 🎓 Education
 
-\<h2>🎓 Education\</h2>
+**Yeshwantrao Chavan College of Engineering (YCCE), Nagpur**
 
-\<p>\<b>Yeshwantrao Chavan College of Engineering (YCCE), Nagpur\</b>\</p>
+Bachelor of Technology – Artificial Intelligence and Data Science
 
-\<p>Bachelor of Technology – Artificial Intelligence and Data Science\</p>
-
-\<ul>
-&#x20; \<li>Duration: 2023–2027\</li>
-&#x20; \<li>CGPA: 8.67/10\</li>
-\</ul>
+- Duration: 2023–2027
+- CGPA: 8.67/10
 
 ---
 
-\<!-- CERTIFICATIONS -->
+## 📜 Certifications
 
-\<h2>📜 Certifications\</h2>
-
-\<ul>   \<li>Create Effective Prompts for Generative AI Training Tools – Microsoft\</li>   \<li>Getting Started with Generative AI – IBM\</li>   \<li>Introduction to Data Analytics in Google Cloud – Google\</li>   \<li>BCG Data Science Job Simulation – Forage\</li>   \<li>Deloitte Australia Data Analytics Job Simulation – Forage\</li>   \<li>Database Management System – NPTEL\</li>   \<li>Fundamentals of Object-Oriented Programming in C++ – NPTEL\</li> \</ul>
-
----
-
-\<!-- GITHUB ANALYTICS -->
-
-\<h2>📊 GitHub Analytics\</h2>
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=pushpakgaidhane294&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=pushpakgaidhane294\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pushpakgaidhane294&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pushpakgaidhane294\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
-
-\<p align="center">   \<img width="65%" src="[https://streak-stats.demolab.com?user=pushpakgaidhane294&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=pushpakgaidhane294\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+- Create Effective Prompts for Generative AI Training Tools – Microsoft
+- Getting Started with Generative AI – IBM
+- Introduction to Data Analytics in Google Cloud – Google
+- BCG Data Science Job Simulation – Forage
+- Deloitte Australia Data Analytics Job Simulation – Forage
+- Database Management System – NPTEL
+- Fundamentals of Object-Oriented Programming in C++ – NPTEL
 
 ---
 
-\<!-- CONNECT -->
+## 📊 GitHub Analytics
 
-\<h2>🤝 Connect With Me\</h2>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pushpakgaidhane294&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<a href="[https://github.com/pushpakgaidhane294](https://github.com/pushpakgaidhane294)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/pushpak-gaidhane](https://www.linkedin.com/in/pushpak-gaidhane)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:pushpakgaidhane\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pushpakgaidhane294&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<b>🌐 Portfolio:\</b> Add your final Vercel URL here after deployment. \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=pushpakgaidhane294&theme=tokyonight&hide_border=true)
 
 ---
 
-\<h3 align="center">⭐ Thanks for visiting my GitHub profile!\</h3>
+## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<i>Building solutions | Learning continuously | Growing every day\</i>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pushpakgaidhane294)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushpak-gaidhane)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pushpakgaidhane@gmail.com)
+
+---
+
+### ⭐ Thanks for visiting my GitHub profile!
+
+*Building solutions | Learning continuously | Growing every day*
