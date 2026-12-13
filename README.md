@@ -162,17 +162,6 @@ Bachelor of Technology – Artificial Intelligence and Data Science
 - Fundamentals of Object-Oriented Programming in C++ – NPTEL
 
 ---
-
-## 📊 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pushpakgaidhane294&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pushpakgaidhane294&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=pushpakgaidhane294&theme=tokyonight&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pushpakgaidhane294)
